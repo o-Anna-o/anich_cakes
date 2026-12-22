@@ -1,32 +1,52 @@
-# React + TypeScript + Vite
+### Демонстрация веб-приложения: [https://o-anna-o.github.io/anich_cakes/](https://o-anna-o.github.io/anich_cakes/)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+ [Данное фронтенд-приложение](https://o-anna-o.github.io/anich_cakes/) - портфолио моего хобби. Оно объединяет фотографии десертов, их описания, состав и КБЖУ в одном интерактивном каталоге. Работы распределены по категориям, для удобства навигации.
 
-Currently, two official plugins are available:
+## Возможности приложения
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Каталог десертов.** Просмотр работ, распределённых по шести  
+    категориям
+- **Карточки десертов.** Просмотр названия, фотографий, калорийности,  
+    описания и состава.
+- **Поиск.** Поиск десертов по названию.
+- **Фильтрация по составу.** Подбор десертов по характеристикам,  
+    например: веганский состав, отсутствие лактозы, яиц, белого сахара  
+    или белой муки, отсутствие термической обработки.
+- **Адаптивный интерфейс.** Возможность пользоваться каталогом на  
+    компьютерах и мобильных устройствах.
+- **Навигация по приложению.** Переход между главной страницей,  
+    категориями и подробной страницей выбранного десерта.
+## Запуск проекта локально
 
-## React Compiler
+### 1. Установка зависимостей
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Убедитесь, что установлен Node.js и npm. Затем выполните:
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+``` bash
+npm install
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Команда установит зависимости, перечисленные в `package.json`.
+
+### 3. Запуск режима разработки
+
+Выполните:
+
+``` bash
+npm run dev
+```
+
+Vite запустит локальный сервер разработки и выведет адрес приложения в
+терминал. Откройте указанный адрес в браузере. В конфигурации Vite задан
+базовый путь `/anich_cakes/`, поэтому локальный адрес может выглядеть
+так:
+
+``` text
+http://localhost:5173/anich_cakes/
+```
+
+После изменения исходных файлов Vite автоматически обновляет приложение
+в браузере.
+
+Для остановки сервера нажмите `Ctrl + C` в терминале.
+
